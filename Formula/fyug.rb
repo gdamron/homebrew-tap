@@ -12,13 +12,13 @@
 class Fyug < Formula
   desc "Interactive and generative music runtime — CLI, serve, and MCP adapter"
   homepage "https://github.com/Ilusiv-media/fyug"
-  version "2026.11.3"
+  version "2026.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Ilusiv-media/fyug/releases/download/v#{version}/fyug-tools-aarch64-apple-darwin.tar.gz"
-      sha256 "eeade6f7bfe91aeaa7949fbb7a42f9fa37fc5dfdd4aabedbda631ec99641b5e9"
+      sha256 "a31669ba86888f49257e097cee58c305d0654feb9c5bc7964b6bb7c9d33c66be"
     end
     # Releases publish no Intel Mac build.
   end
@@ -26,11 +26,11 @@ class Fyug < Formula
   on_linux do
     on_arm do
       url "https://github.com/Ilusiv-media/fyug/releases/download/v#{version}/fyug-tools-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5802c7ae1c0b9a957b084ab75ddf5124dfdb4e9afe47d84a6061bff869fea4bb"
+      sha256 "221685088e3ed3f68536cc88f3d6c1d21d7e5f87a49929574ebf3ba4fe828981"
     end
     on_intel do
       url "https://github.com/Ilusiv-media/fyug/releases/download/v#{version}/fyug-tools-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d8a9c79465b4a449416fae23e0c3dbba6886fdafb74ed7057c8dd2d2a1b7564a"
+      sha256 "71b4d6ad3c1e5d26ccddcc0f0e043a267447fbe75c1d50cfe70dc4fffb2a48de"
     end
 
     # The Linux binaries link ALSA at runtime for audio output.
